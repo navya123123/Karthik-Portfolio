@@ -1,0 +1,1398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Karthik Shetty | Project Manager Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Karthik Shetty - Project Manager specializing in signage, infrastructure, and commercial projects in UAE and India." />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #050816;
+      --bg-alt: #0b1020;
+      --accent: #4f46e5;
+      --accent-soft: rgba(79, 70, 229, 0.12);
+      --accent-strong: rgba(79, 70, 229, 0.35);
+      --text: #f9fafb;
+      --muted: #9ca3af;
+      --card-bg: #0f172a;
+      --border-subtle: rgba(148, 163, 184, 0.35);
+      --chip-bg: rgba(15, 23, 42, 0.85);
+      --shadow-soft: 0 22px 45px rgba(15, 23, 42, 0.95);
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --radius-pill: 999px;
+      --transition-fast: 180ms ease-out;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #111827 0, #020617 55%, #000 100%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Layout */
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .shell {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1.75rem 1.25rem 4rem;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(22px);
+      background: linear-gradient(to bottom, rgba(2, 6, 23, 0.98), rgba(2, 6, 23, 0.85), transparent);
+      border-bottom: 1px solid rgba(51, 65, 85, 0.6);
+    }
+
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .nav-logo {
+      width: 36px;
+      height: 36px;
+      border-radius: 40%;
+      background: radial-gradient(circle at 20% 0%, #6366f1, #22c55e);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: #e5e7eb;
+      font-size: 0.9rem;
+      box-shadow: 0 10px 25px rgba(79, 70, 229, 0.65);
+    }
+
+    .nav-title {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .nav-title span:first-child {
+      font-size: 0.9rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .nav-title span:last-child {
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      padding-bottom: 0.3rem;
+      border-bottom: 1px solid transparent;
+      transition: color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+      border-bottom-color: rgba(148, 163, 184, 0.7);
+      transform: translateY(-1px);
+    }
+
+    .nav-cta {
+      border-radius: 999px;
+      padding: 0.35rem 0.9rem;
+      border: 1px solid rgba(148, 163, 184, 0.8);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: #e5e7eb;
+      background: radial-gradient(circle at top left, rgba(148, 163, 184, 0.2), transparent 55%);
+      transition: background var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .nav-cta:hover {
+      background: radial-gradient(circle at top left, rgba(79, 70, 229, 0.3), transparent 55%);
+      border-color: rgba(129, 140, 248, 0.95);
+      transform: translateY(-1px);
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.9);
+    }
+
+    /* Hero */
+
+    .hero {
+      padding-top: 2.8rem;
+      padding-bottom: 2.5rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.1fr);
+      gap: 3.25rem;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      letter-spacing: 0.22em;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .hero-eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 14px rgba(34, 197, 94, 0.9);
+    }
+
+    .hero-title {
+      font-size: clamp(2.4rem, 3.1vw + 1rem, 3.3rem);
+      line-height: 1.1;
+      margin-bottom: 0.7rem;
+      letter-spacing: -0.03em;
+    }
+
+    .hero-title span.accent {
+      background: linear-gradient(to right, #6366f1, #22c55e);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 36rem;
+      margin-bottom: 1.65rem;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero-tag {
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      padding: 0.25rem 0.75rem;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.17em;
+      color: #e5e7eb;
+      background: rgba(15, 23, 42, 0.7);
+      backdrop-filter: blur(10px);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .btn-primary {
+      border-radius: 999px;
+      padding: 0.85rem 1.7rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      background: radial-gradient(circle at 20% 0, #4f46e5, #22c55e);
+      color: #f9fafb;
+      box-shadow: 0 16px 40px rgba(15, 23, 42, 0.9);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), filter var(--transition-fast), opacity var(--transition-fast);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1.5px);
+      filter: brightness(1.04);
+      box-shadow: 0 22px 50px rgba(15, 23, 42, 0.95);
+    }
+
+    .btn-secondary {
+      border-radius: 999px;
+      padding: 0.8rem 1.4rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      color: var(--muted);
+      background: rgba(15, 23, 42, 0.7);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(15, 23, 42, 0.95);
+      color: #e5e7eb;
+      transform: translateY(-1px);
+      box-shadow: 0 14px 35px rgba(15, 23, 42, 0.95);
+      border-color: rgba(148, 163, 184, 0.95);
+    }
+
+    .hero-meta {
+      margin-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .hero-meta-item strong {
+      display: block;
+      font-size: 0.9rem;
+      margin-bottom: 0.1rem;
+      color: #e5e7eb;
+    }
+
+    .hero-right {
+      position: relative;
+    }
+
+    .hero-card {
+      border-radius: var(--radius-xl);
+      padding: 1.5rem 1.4rem;
+      background: radial-gradient(circle at top left, rgba(148, 163, 184, 0.15), rgba(15, 23, 42, 0.98));
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+      backdrop-filter: blur(18px);
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background: radial-gradient(circle at 0 0, rgba(79, 70, 229, 0.68), transparent 55%);
+      opacity: 0.35;
+      mix-blend-mode: screen;
+      pointer-events: none;
+    }
+
+    .hero-card-inner {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 1.4rem;
+      z-index: 1;
+    }
+
+    .hero-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .hero-avatar {
+      width: 54px;
+      height: 54px;
+      border-radius: 999px;
+      background: conic-gradient(from 180deg, #22c55e, #6366f1, #22c55e);
+      padding: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-avatar-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background: radial-gradient(circle at 30% 0, #1f2937, #020617);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;        /* NEW: so the image stays inside the circle */
+}
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;       /* Keeps your face centered nicely */
+}
+    .hero-card-title {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .hero-card-title span:first-child {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--muted);
+    }
+
+    .hero-card-title span:last-child {
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .hero-pills {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 0.4rem;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+    }
+
+    .pill {
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      padding: 0.28rem 0.6rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .hero-card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.8rem;
+      font-size: 0.78rem;
+    }
+
+    .card-stat {
+      border-radius: var(--radius-lg);
+      padding: 0.8rem 0.9rem;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(30, 64, 175, 0.8);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.85);
+    }
+
+    .card-stat-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .card-stat-value {
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .card-stat-note {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 0.2rem;
+    }
+
+    .hero-card-footer {
+      margin-top: 0.6rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.77rem;
+      color: var(--muted);
+    }
+
+    .hero-card-footer strong {
+      color: #e5e7eb;
+    }
+
+    .hero-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 12px rgba(34, 197, 94, 0.9);
+    }
+
+    /* Sections */
+
+    section {
+      padding: 1.75rem 0;
+    }
+
+    .section-header {
+      margin-bottom: 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .section-title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .section-kicker {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      color: var(--muted);
+      letter-spacing: 0.2em;
+    }
+
+    .section-title {
+      font-size: 1.4rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .section-subtitle {
+      font-size: 0.9rem;
+      color: var(--muted);
+      max-width: 30rem;
+    }
+
+    /* About */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.7fr) minmax(0, 1.3fr);
+      gap: 2rem;
+      align-items: flex-start;
+    }
+
+    .about-text {
+      font-size: 0.96rem;
+      color: #e5e7eb;
+    }
+
+    .about-text p + p {
+      margin-top: 0.9rem;
+    }
+
+    .about-highlights {
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .about-item {
+      border-radius: var(--radius-lg);
+      padding: 0.9rem 1rem;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .about-item strong {
+      display: block;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      margin-bottom: 0.25rem;
+      color: var(--muted);
+    }
+
+    .about-item span {
+      font-size: 0.95rem;
+    }
+
+    /* Skills */
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .chip {
+      border-radius: var(--radius-pill);
+      padding: 0.4rem 0.85rem;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      background: var(--chip-bg);
+      font-size: 0.78rem;
+      color: #e5e7eb;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .skill-card {
+      border-radius: var(--radius-lg);
+      padding: 0.9rem 1rem;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .skill-card h4 {
+      font-size: 0.9rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .skill-note {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 0.3rem;
+    }
+
+    /* Projects */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.9rem;
+    }
+
+    .project-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      padding: 0.85rem 0.9rem;
+      background: radial-gradient(circle at top left, rgba(79, 70, 229, 0.35), rgba(15, 23, 42, 0.95));
+      border: 1px solid rgba(129, 140, 248, 0.55);
+      overflow: hidden;
+    }
+
+    .project-card::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background: radial-gradient(circle at top, rgba(56, 189, 248, 0.25), transparent 60%);
+      opacity: 0.35;
+      mix-blend-mode: screen;
+      pointer-events: none;
+    }
+
+    .project-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .project-client {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: #cbd5f5;
+      margin-bottom: 0.2rem;
+    }
+
+    .project-name {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 0.15rem;
+    }
+
+    .project-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Experience */
+
+    .timeline {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.4fr);
+      gap: 1.4rem;
+    }
+
+    .timeline-column h4 {
+      font-size: 0.95rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: 0.4rem;
+      top: 0.25rem;
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #6366f1;
+      box-shadow: 0 0 12px rgba(99, 102, 241, 0.9);
+    }
+
+    .timeline-role {
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .timeline-company {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .timeline-dates {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+
+    .timeline-list {
+      font-size: 0.85rem;
+      color: #e5e7eb;
+    }
+
+    .timeline-list li + li {
+      margin-top: 0.2rem;
+    }
+
+    /* Education & Details */
+
+    .edu-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.4fr);
+      gap: 1.4rem;
+    }
+
+    .edu-card {
+      border-radius: var(--radius-lg);
+      padding: 1rem 1.1rem;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .edu-card h4 {
+      font-size: 0.95rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .edu-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .details-list {
+      list-style: none;
+      font-size: 0.88rem;
+    }
+
+    .details-list li + li {
+      margin-top: 0.35rem;
+    }
+
+    .details-label {
+      font-weight: 500;
+      color: var(--muted);
+      margin-right: 0.3rem;
+    }
+
+    /* Contact */
+
+    .contact-card {
+      border-radius: var(--radius-xl);
+      padding: 1.3rem 1.25rem;
+      background: linear-gradient(135deg, rgba(79, 70, 229, 0.22), rgba(15, 23, 42, 0.98));
+      border: 1px solid rgba(129, 140, 248, 0.8);
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.2fr);
+      gap: 1.4rem;
+      align-items: center;
+    }
+
+    .contact-text h3 {
+      font-size: 1.3rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .contact-text p {
+      font-size: 0.9rem;
+      color: #e5e7eb;
+      max-width: 24rem;
+    }
+
+    .contact-info {
+      display: grid;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+    }
+
+    .contact-info span {
+      display: flex;
+      gap: 0.4rem;
+      align-items: baseline;
+      word-break: break-all;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: #c7d2fe;
+      min-width: 82px;
+    }
+
+    .footer {
+      padding: 1.5rem 0 0.5rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 960px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero-right {
+        order: -1;
+      }
+      .nav-links {
+        display: none;
+      }
+      .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .timeline,
+      .edu-grid,
+      .about-grid,
+      .contact-card {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .shell {
+        padding-inline: 1rem;
+      }
+      .hero {
+        padding-top: 2.2rem;
+      }
+      .projects-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .skills-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+  <!-- Navigation -->
+  <header>
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <div class="nav-logo">KS</div>
+        <div class="nav-title">
+          <span>Portfolio</span>
+          <span>Karthik Shetty</span>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="nav-cta">Let’s Talk →</a>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div>
+        <div class="hero-eyebrow">
+          <span class="hero-eyebrow-dot"></span>
+          PROJECT MANAGER • SIGNAGE & INFRASTRUCTURE
+        </div>
+        <h1 class="hero-title">
+          Hi, I’m <span class="accent">Karthik Shetty</span><br />
+          Managing high-impact signage & infrastructure projects.
+        </h1>
+        <p class="hero-subtitle">
+          Project Manager with 10+ years of experience delivering complex signage, branding,
+          commercial and infrastructure projects across Abu Dhabi and India — from schools and
+          museums to airports, malls and large-scale mixed-use developments.
+        </p>
+
+        <div class="hero-tags">
+          <span class="hero-tag">Signage & Branding</span>
+          <span class="hero-tag">Infrastructure</span>
+          <span class="hero-tag">Commercial & Residential</span>
+          <span class="hero-tag">Airports & Museums</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">
+            View Key Projects
+            <span>↓</span>
+          </a>
+          <a href="#experience" class="btn-secondary">
+            Experience Timeline
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <strong>Based in</strong>
+            Abu Dhabi, United Arab Emirates
+          </div>
+          <div class="hero-meta-item">
+            <strong>Total Experience</strong>
+            10+ Years in UAE & India
+          </div>
+          <div class="hero-meta-item">
+            <strong>Industry Focus</strong>
+            Signage, Infrastructure, Retail, Hospitality, Education, Aviation
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Right Card -->
+      <div class="hero-right">
+        <div class="hero-card">
+          <div class="hero-card-inner">
+            <div class="hero-card-header">
+              <div class="hero-avatar">
+              <div class="hero-avatar-inner">
+           <img src="profile.jpg" alt="Karthik Shetty" class="hero-photo" />
+            </div>
+           </div>
+              <div class="hero-card-title">
+                <span>Featured Projects</span>
+                <span>Curated UAE Portfolio</span>
+              </div>
+              <div class="hero-pills">
+                <span class="pill">Airports</span>
+                <span class="pill">Museums</span>
+                <span class="pill">Schools</span>
+              </div>
+            </div>
+
+            <div class="hero-card-grid">
+              <div class="card-stat">
+                <div class="card-stat-label">Budget Range</div>
+                <div class="card-stat-value">Up to AED 6.5M</div>
+                <div class="card-stat-note">Signage & branding scope</div>
+              </div>
+              <div class="card-stat">
+                <div class="card-stat-label">Key Sectors</div>
+                <div class="card-stat-value">10+</div>
+                <div class="card-stat-note">Education, Retail, Aviation & more</div>
+              </div>
+              <div class="card-stat">
+                <div class="card-stat-label">UAE Experience</div>
+                <div class="card-stat-value">7+ Years</div>
+                <div class="card-stat-note">Abu Dhabi focused</div>
+              </div>
+              <div class="card-stat">
+                <div class="card-stat-label">Landmark Assets</div>
+                <div class="card-stat-value">15+ Sites</div>
+                <div class="card-stat-note">Includes SZGM, NYUAD, Reem Mall</div>
+              </div>
+            </div>
+
+            <div class="hero-card-footer">
+              <div class="hero-status">
+                <span class="status-dot"></span>
+                <span>Open to senior project roles in UAE</span>
+              </div>
+              <div>
+                Latest roles: <strong>Project Manager</strong>, Joseph Group LLC
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="section-header">
+        <div class="section-title-block">
+          <div class="section-kicker">About</div>
+          <h2 class="section-title">Profile at a glance</h2>
+        </div>
+        <p class="section-subtitle">
+          Blending civil engineering foundations with hands-on project delivery in signage,
+          branding and infrastructure across complex, multi-stakeholder environments.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am a results-driven Project Manager with deep experience leading large-scale
+            signage, branding, commercial, residential and infrastructure projects. My work
+            spans high-profile environments such as airports, schools, universities, malls,
+            museums and cultural landmarks across Abu Dhabi.
+          </p>
+          <p>
+            I specialize in coordinating multidisciplinary teams, aligning client and consultant
+            expectations, and ensuring projects are executed safely, on time and within budget.
+            From tender review and contract negotiation to technical coordination and site
+            delivery, I manage the complete lifecycle of signage and built-environment projects.
+          </p>
+        </div>
+
+        <div class="about-highlights">
+          <div class="about-item">
+            <strong>Current Role</strong>
+            <span>Project Manager, Joseph Group L.L.C., Abu Dhabi (Jul 2019 – Present)</span>
+          </div>
+          <div class="about-item">
+            <strong>Sector Coverage</strong>
+            <span>Retail, Residential, Hospitality, Data Centres, Schools, Museums, Airports, Healthcare</span>
+          </div>
+          <div class="about-item">
+            <strong>Key Capabilities</strong>
+            <span>Project planning, stakeholder management, VO claims, QA/QC, authority approvals & site coordination</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="section-header">
+        <div class="section-title-block">
+          <div class="section-kicker">Skills</div>
+          <h2 class="section-title">What I bring to your projects</h2>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h4>Project Management & Planning</h4>
+          <div class="chips">
+            <span class="chip">Project Scheduling</span>
+            <span class="chip">Resource Planning</span>
+            <span class="chip">Risk Management</span>
+          </div>
+          <p class="skill-note">
+            Experienced in leading end-to-end project lifecycles from concept through completion.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <h4>Signage & Branding Delivery</h4>
+          <div class="chips">
+            <span class="chip">Wayfinding</span>
+            <span class="chip">Digital & Structural Signage</span>
+            <span class="chip">Brand Roll-outs</span>
+          </div>
+          <p class="skill-note">
+            Deep expertise in printing, signage, branding and event-related installations.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <h4>Stakeholder & Contract Management</h4>
+          <div class="chips">
+            <span class="chip">Client Liaison</span>
+            <span class="chip">Consultant Coordination</span>
+            <span class="chip">Subcontractor Management</span>
+          </div>
+          <p class="skill-note">
+            Single point of contact managing expectations, VO claims, and commercial alignment.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <h4>Commercial & Tender Analysis</h4>
+          <div class="chips">
+            <span class="chip">BOQ Review</span>
+            <span class="chip">Scope Gaps</span>
+            <span class="chip">Value Engineering</span>
+          </div>
+          <p class="skill-note">
+            Experienced in reviewing tenders, identifying risks and optimizing project costs.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <h4>Construction & Civil Engineering</h4>
+          <div class="chips">
+            <span class="chip">Substructure & Superstructure</span>
+            <span class="chip">Bridges & Infrastructure</span>
+            <span class="chip">QA/QC Compliance</span>
+          </div>
+          <p class="skill-note">
+            Strong civil engineering foundation from roles in major infrastructure companies in India.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <h4>Tools & Platforms</h4>
+          <div class="chips">
+            <span class="chip">AutoCAD</span>
+            <span class="chip">MS Projects</span>
+            <span class="chip">Primavera</span>
+            <span class="chip">MS Office Suite</span>
+          </div>
+          <p class="skill-note">
+            Comfortable working across technical, planning and office productivity tools.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="section-header">
+        <div class="section-title-block">
+          <div class="section-kicker">Projects</div>
+          <h2 class="section-title">Selected UAE project portfolio</h2>
+        </div>
+        <p class="section-subtitle">
+          A snapshot of key signage and branding projects delivered as Project Manager at
+          Joseph Group L.L.C. in Abu Dhabi.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-inner">
+            <div class="project-client">ADEC • Abu Dhabi</div>
+            <h3 class="project-name">Future Schools Branding (10 Schools)</h3>
+            <div class="project-meta">
+              Budget: AED 6.5M<br />
+              Scope: Full signage & branding package for multiple educational campuses.
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-inner">
+            <div class="project-client">Sheikh Zayed Grand Mosque</div>
+            <h3 class="project-name">Signage & Visitor Wayfinding</h3>
+            <div class="project-meta">
+              Budget: AED 3M<br />
+              High-profile cultural landmark with stringent quality and aesthetic controls.
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-inner">
+            <div class="project-client">NYU Abu Dhabi</div>
+            <h3 class="project-name">Campus Signage & Branding</h3>
+            <div class="project-meta">
+              Budget: AED 3M<br />
+              Coordination with international stakeholders and design consultants.
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-inner">
+            <div class="project-client">Zayed National Museum</div>
+            <h3 class="project-name">Museum Branding & Wayfinding</h3>
+            <div class="project-meta">
+              Budget: AED 2.8M<br />
+              Technical signage solutions for a landmark cultural institution.
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-inner">
+            <div class="project-client">Yas Island</div>
+            <h3 class="project-name">Yas South Development</h3>
+            <div class="project-meta">
+              Budget: AED 2.5M<br />
+              Signage across mixed-use development and public realm environments.
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-inner">
+            <div class="project-client">Yas Creative Hub</div>
+            <h3 class="project-name">Creative Cluster Signage</h3>
+            <div class="project-meta">
+              Budget: AED 2M<br />
+              Branding and wayfinding for media & creative industries hub.
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-inner">
+            <div class="project-client">Abrahamic Family House</div>
+            <h3 class="project-name">Interfaith Landmark Signage</h3>
+            <div class="project-meta">
+              Budget: AED 1.5M<br />
+              Sensitive, multi-faith site requiring careful stakeholder coordination.
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-inner">
+            <div class="project-client">Abu Dhabi</div>
+            <h3 class="project-name">Midfield Terminal Airport & Reem Mall</h3>
+            <div class="project-meta">
+              Budget: AED 1M–1.5M<br />
+              Large-scale public and retail environments with complex wayfinding demands.
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-inner">
+            <div class="project-client">ADNOC HQ & Others</div>
+            <h3 class="project-name">Corporate & Mixed-Use Assets</h3>
+            <div class="project-meta">
+              Includes ADNOC Headquarters, Al Mariah Central Mall, MAYAN Yas Living, Parsons HQ and more.
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <div class="section-header">
+        <div class="section-title-block">
+          <div class="section-kicker">Experience</div>
+          <h2 class="section-title">Career timeline</h2>
+        </div>
+        <p class="section-subtitle">
+          From civil engineering roles in India to managing multi-million-dirham signage projects
+          across Abu Dhabi.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-column">
+          <h4>UAE Experience</h4>
+
+          <div class="timeline-item">
+            <div class="timeline-role">Project Manager</div>
+            <div class="timeline-company">Joseph Group L.L.C., Abu Dhabi</div>
+            <div class="timeline-dates">Jul 2019 – Present</div>
+            <ul class="timeline-list">
+              <li>Lead multiple signage projects up to AED 6.5M across diverse sectors.</li>
+              <li>Act as single point of contact between client, consultant, production and supply chain.</li>
+              <li>Review tenders, identify scope gaps and advise on technical and constructability issues.</li>
+              <li>Negotiate subcontract agreements, manage VOs and maintain long-term client relationships.</li>
+              <li>Ensure worker welfare, quality, safety and timely delivery across all project stages.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-role">Operations Manager</div>
+            <div class="timeline-company">Smart Signs L.L.C., Abu Dhabi</div>
+            <div class="timeline-dates">Mar 2018 – May 2019</div>
+            <ul class="timeline-list">
+              <li>Planned and executed multiple signage projects for airports, hospitals and hospitality assets.</li>
+              <li>Managed authority permits, outsourcing, machinery maintenance and procurement.</li>
+              <li>Coordinated designers, fabricators and installers to meet timelines and quality standards.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-role">Senior Project Engineer</div>
+            <div class="timeline-company">United Colour Film L.L.C., Abu Dhabi</div>
+            <div class="timeline-dates">Mar 2017 – May 2018</div>
+            <ul class="timeline-list">
+              <li>Managed digital, structural, directional and wayfinding signage for major clients.</li>
+              <li>Oversaw interior and exterior works for ADNOC filling stations and other assets.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-column">
+          <h4>India Experience</h4>
+
+          <div class="timeline-item">
+            <div class="timeline-role">Senior Civil Engineer</div>
+            <div class="timeline-company">RNS Infrastructure Ltd, Karnataka</div>
+            <div class="timeline-dates">Dec 2015 – Feb 2017</div>
+            <ul class="timeline-list">
+              <li>Supervised substructure and superstructure works for major bridges and infrastructure projects.</li>
+              <li>Managed subcontractor billing, rate analysis and material/documentation compliance.</li>
+              <li>Resolved interface and clash issues via workshops with clients and design consultants.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-role">Civil Engineer</div>
+            <div class="timeline-company">Coastal Projects Ltd, Karnataka</div>
+            <div class="timeline-dates">Jul 2014 – Dec 2015</div>
+            <ul class="timeline-list">
+              <li>Led on-site execution, ensuring adherence to approved designs and shop drawings.</li>
+              <li>Coordinated design approvals, inspections and stakeholder progress reviews.</li>
+              <li>Maintained documentation: method statements, WIRs, material submittals and registers.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Details -->
+    <section id="education">
+      <div class="section-header">
+        <div class="section-title-block">
+          <div class="section-kicker">Background</div>
+          <h2 class="section-title">Education & personal details</h2>
+        </div>
+      </div>
+
+      <div class="edu-grid">
+        <div class="edu-card">
+          <h4>Education</h4>
+          <p>
+            <strong>Bachelor of Engineering (B.E.) – Civil Engineering</strong><br />
+            Visvesvaraya Technological University, India<br />
+            2010 – 2014
+          </p>
+        </div>
+
+        <div class="edu-card">
+          <h4>Personal & Language Details</h4>
+          <ul class="details-list">
+            <li><span class="details-label">Date of Birth:</span> 18 April 1992</li>
+            <li><span class="details-label">Nationality:</span> Indian</li>
+            <li><span class="details-label">Marital Status:</span> Single</li>
+            <li><span class="details-label">Languages:</span> English, Hindi, Kannada</li>
+            <li><span class="details-label">Driving License:</span> Yes</li>
+            <li><span class="details-label">Current Location:</span> Abu Dhabi, United Arab Emirates</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="section-header">
+        <div class="section-title-block">
+          <div class="section-kicker">Contact</div>
+          <h2 class="section-title">Let’s work together</h2>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-text">
+          <h3>Open to opportunities in the UAE</h3>
+          <p>
+            If you’re looking for a Project Manager to lead signage, branding or infrastructure
+            work across complex environments in the UAE, I’d be glad to connect.
+          </p>
+        </div>
+
+        <div class="contact-info">
+          <span>
+            <span class="contact-label">Email</span>
+            <a href="mailto:shettykarthik6767@gmail.com">shettykarthik6767@gmail.com</a>
+          </span>
+          <span>
+            <span class="contact-label">Mobile</span>
+            <a href="tel:+971529937579">+971 52 993 7579</a>
+          </span>
+          <span>
+            <span class="contact-label">LinkedIn</span>
+            <a href="https://linkedin.com/in/karthik-shetty-6323b377" target="_blank" rel="noreferrer">
+              linkedin.com/in/karthik-shetty-6323b377
+            </a>
+          </span>
+          <span>
+            <span class="contact-label">Location</span>
+            Abu Dhabi, United Arab Emirates
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      © <span id="year"></span> Karthik Shetty • Portfolio
+    </div>
+  </main>
+</div>
+
+<script>
+  // Set footer year automatically
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Smooth scrolling for in-page links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener("click", function (e) {
+      const targetId = this.getAttribute("href");
+      if (targetId && targetId !== "#") {
+        e.preventDefault();
+        const el = document.querySelector(targetId);
+        if (el) {
+          window.scrollTo({
+            top: el.offsetTop - 80,
+            behavior: "smooth"
+          });
+        }
+      }
+    });
+  });
+</script>
+</body>
+</html>
